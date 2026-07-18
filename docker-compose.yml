@@ -1,0 +1,7 @@
+# No docker-compose.yml was provided in the source package — generated for structural consistency.
+services:
+  ch07-cookie-heist:
+    build: .
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
